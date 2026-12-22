@@ -171,4 +171,4 @@ python manage.py test --settings=config.test_settings
 - [Redis و کارایی](docs/07-کش-و-کارایی.md)
 - [Docker و اجرای اوبونتو](docs/08-docker-و-اجرا.md)
 - [تمرین‌های دانشجو](docs/23-student-exercises.md)
-- [پاسخ‌نامهٔ مدرس](docs/24-instructor-solutions.md)
+- [پاسخ‌نامهٔ اصلی](docs/24-instructor-solutions.md)
