@@ -1,3 +1,5 @@
+<div dir="rtl" align="right">
+
 # REST API
 
 API قراردادی برای گفتگو میان client و server است. REST منابع را با URL نشان می‌دهد؛ HTTP request شامل روش، مسیر، header و گاهی body است. پاسخ HTTP شامل status code و بدنه است. `GET` خواندن، `POST` ساخت، `PATCH` تغییر بخشی و `DELETE` حذف است. JSON قالب متنی کلید/مقدار است.
@@ -23,10 +25,16 @@ Serializer دادهٔ ورودی را اعتبارسنجی می‌کند و مد
 
 Status codeهای مهم: 200 موفق، 201 ساخته شد، 204 موفق بدون بدنه، 400 ورودی نامعتبر، 401 نیاز به ورود، 403 ممنوع و 404 پیدا نشد.
 
+<div dir="ltr">
+
 ```bash
 curl 'http://localhost:8000/api/v1/products/?search=python&category__slug=programming&ordering=-price'
 curl -X POST http://localhost:8000/api/v1/cart/items/ -H 'Authorization: Bearer TOKEN' -H 'Content-Type: application/json' -d '{"product_id":1,"quantity":2}'
 curl -X POST http://localhost:8000/api/v1/orders/ -H 'Authorization: Bearer TOKEN'
 ```
 
+</div>
+
 ثبت سفارش در `transaction.atomic` انجام می‌شود: قفل سبد، خواندن قیمت کنونی از Product، ساخت snapshot و پاک‌کردن سبد. فیلد قیمت از client خوانده نمی‌شود. همهٔ querysetهای cart و order با کاربر جاری محدود شده‌اند.
+
+</div>

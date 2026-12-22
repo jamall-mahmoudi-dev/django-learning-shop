@@ -1,3 +1,5 @@
+<div dir="rtl" align="right">
+
 # پاسخ‌نامهٔ مدرس
 
 این جواب‌ها نمونه‌اند؛ می‌توان راه‌حل دیگری پذیرفت اگر مرزهای امنیت و کارایی حفظ شوند.
@@ -22,3 +24,5 @@
 18. در `CartItemSerializer.validate_quantity` مقدار را بین 1 و 99 محدود کنید؛ `APIClient` مقدار 0 و 100 را ارسال کند و 400 بگیرد.
 
 پس از هر تغییر `docker compose exec web python manage.py test` و در تغییر مدل `makemigrations`/`migrate` را اجرا کنید.
+
+</div>
