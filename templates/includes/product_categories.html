@@ -1,0 +1,1 @@
+{% load i18n %}<ul class="compact">{% for category in categories %}<li>{{ category.name }}</li>{% empty %}<li>{% trans "No categories yet." %}</li>{% endfor %}</ul>

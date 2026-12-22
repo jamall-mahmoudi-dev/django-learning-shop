@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% load i18n %}{% block content %}<h1>{% trans "Create account" %}</h1><form method="post">{% csrf_token %}{{ form.as_p }}<button>{% trans "Register" %}</button></form>{% endblock %}

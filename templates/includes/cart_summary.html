@@ -1,0 +1,1 @@
+{% load i18n shop_tags %}<section class="summary"><h3>{% trans "Cart summary" %}</h3>{% if items %}<p>{% trans "Items" %}: {{ item_count }}</p><p>{% trans "Total" %}: {{ total|toman }}</p>{% else %}<p>{% trans "Your cart is empty." %}</p>{% endif %}</section>

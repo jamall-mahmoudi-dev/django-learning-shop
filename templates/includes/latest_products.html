@@ -1,0 +1,1 @@
+{% load i18n shop_tags %}<ul class="compact">{% for product in latest_products %}<li><a href="{% url 'product-detail' product.pk %}">{{ product.name }}</a> — {{ product.final_price|toman }}</li>{% empty %}<li>{% trans "No courses yet." %}</li>{% endfor %}</ul>
